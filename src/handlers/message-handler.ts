@@ -25,7 +25,7 @@ let rebootGroupId: string | null = null;
 /** 重启倒计时开始时间戳 */
 let rebootStartTime: number | null = null;
 /** 重启倒计时总长（毫秒） */
-const REBOOT_DELAY_MS = 5 * 60 * 1000; // 5分钟（原来是0.5*60*1000，应该是笔误，修正为5分钟）
+const REBOOT_DELAY_MS = 5 * 60 * 1000; // 5分钟
 
 /**
  * 清除重启计划
